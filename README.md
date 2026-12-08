@@ -50,9 +50,11 @@ What the instructions encode:
 
 ### Why a harpy eagle?
 
-> *"Harpia é porque a águia mais poderosa e incrível do planeta."*
+I love the harpy eagle. To me it is the most powerful and incredible eagle on the planet — and also an extremely effective and efficient animal, highly observant and lethal. *"Harpia é porque a águia mais poderosa e incrível do planeta."*
 
-The harpy eagle (*Harpia harpyja*) is one of the largest and strongest eagles in the world, and it lives in the forests of Brazil and the Americas. *Aerie*, in English, is the nest of a bird of prey.
+That is how I want the bot to work: **observe calmly, act with precision, and be effective without asking the user for extra effort.**
+
+The harpy eagle (*Harpia harpyja*) is one of the largest and strongest eagles in the world and lives in the forests of Brazil and the Americas. *Aerie*, in English, is the nest of a bird of prey.
 
 ### Lineage
 
