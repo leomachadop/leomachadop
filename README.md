@@ -34,27 +34,32 @@ Currently at Núclea, my focus is acting as a **force multiplier** across squads
 
 ***
 
-## 🦅 Harpy Aerie — Personal Financial Planner
+## 🦅 Harpy Aerie — a bot, not a system
 
 > *"Most people don't have a financial information problem. They have an emotional aversion to money."*
 
-**[Harpy Aerie](https://github.com/leomachadop/harpy-aerie)** is my personal financial planner: a personal AI assistant, grounded in behavioral finance, built for someone who avoids looking at their money. It goes to the user instead of waiting to be opened, leans on defaults and commitment devices rather than financial education, and never moves money without explicit confirmation.
+**[Harpy Aerie](https://github.com/leomachadop/harpy-aerie)** is my personal financial planner, and today it is a **bot**: a reusable set of instructions (in Brazilian Portuguese) that turns a general-purpose AI assistant into a planner built for people who avoid looking at their money. The repository holds the persona (system prompt), the behavioral rules and the step-by-step workflows (skills).
 
-**It does not educate first. It acts first.**
+It started as the design of a custom-built autonomous system. That system is not going to exist — the focus is now the bot. The old design is kept as an archive in the repo's `docs/` folder.
 
-Its conceptual base draws from:
+What the instructions encode:
 
-- **COM-B** — the problem is usually motivation, not capability or opportunity.
-- **EAST / MINDSPACE** — make interaction easy, timely, emotionally safe and low-friction.
-- **Kahneman** — avoid triggering negative System 1 reactions with stressful financial framing.
-- **Commitment devices** — rules, defaults and conversational contracts that protect the user from emotional decision-making.
+- **Behavioral finance first** — *Nudge* (Thaler & Sunstein), *Thinking, Fast and Slow* (Kahneman) and Bernardo Fonseca Nunes. Automatic defaults, such as "caixinhas" on salary day, instead of daily discipline.
+- **Gentle by design** — no judgment, nothing unprompted, never moves money without explicit confirmation, one step at a time.
+- **Workflows** — read-only bank data through Pluggy (Open Finance), fixed vs. variable costs, credit card bill cycle, installments, salary-day caixinhas and seasonal costs.
+
+### Why a harpy eagle?
+
+> *"Harpia é porque a águia mais poderosa e incrível do planeta."*
+
+The harpy eagle (*Harpia harpyja*) is one of the largest and strongest eagles in the world, and it lives in the forests of Brazil and the Americas. *Aerie*, in English, is the nest of a bird of prey.
 
 ### Lineage
 
 | Year | Project | What it is |
 |---|---|---|
 | 2022 | [afp-miscellaneous](https://github.com/leomachadop/afp-miscellaneous) | First sketch of the **Autonomous Financial Planner (AFP)**: an event-driven AWS architecture drawing. Archived. |
-| 2026 | [harpy-aerie](https://github.com/leomachadop/harpy-aerie) | The redesign under the name **Harpy Aerie**: vision, behavioral foundation and design notes. |
+| 2026 | [harpy-aerie](https://github.com/leomachadop/harpy-aerie) | Started as the design of a system that will not be built; now the instruction set for the **Aerie bot**. |
 
 **Built for me first.** What works in practice stays; what doesn't gets cut.
 
