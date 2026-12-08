@@ -38,7 +38,7 @@ Currently at Núclea, my focus is acting as a **force multiplier** across squads
 
 > *"Most people don't have a financial information problem. They have an emotional aversion to money."*
 
-**[Harpy Aerie](https://github.com/leomachadop/harpy-aerie)** is my personal financial-planner project for learning, testing and my own use. It is a **bot**: a reusable set of instructions (in Brazilian Portuguese) that turns a general-purpose AI assistant into a planner built for people who avoid looking at their money. The repository holds the persona (system prompt), the behavioral rules and the step-by-step workflows (skills).
+**[Harpy Aerie](https://github.com/leomachadop/harpy-aerie)** is my personal financial-planner project for learning, testing and my own use. It is a **bot**: a reusable set of instructions (instructions in English; the bot talks to its user in Brazilian Portuguese) that turns a general-purpose AI assistant into a planner built for people who avoid looking at their money. The repository holds the persona (system prompt), the behavioral rules and the step-by-step workflows (skills).
 
 It started as the design of a custom-built autonomous system; today the focus is the bot. The old design is kept as an archive in the repo's `docs/` folder.
 
