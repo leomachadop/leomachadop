@@ -34,55 +34,30 @@ Currently at Núclea, my focus is acting as a **force multiplier** across squads
 
 ***
 
-## 🦅 Harpy Finance — Autonomous Financial Planner (AFP)
+## 🦅 Harpy Aerie — a personal bot project
 
 > *"Most people don't have a financial information problem. They have an emotional aversion to money."*
 
-AFP inverts the equation: the system goes to the user — not the other way around. Transactions captured from any channel (receipt photo, Telegram message, bank CSV, purchase confirmation email) are classified, enriched with real context, and delivered back as natural language analysis.
+**[Harpy Aerie](https://github.com/leomachadop/harpy-aerie)** is my personal financial-planner project for learning, testing and my own use. It is a **bot**: a reusable set of instructions (written in English; the bot talks to its user in Brazilian Portuguese) that turns a general-purpose AI assistant into a planner built for people who avoid looking at their money. The repository holds the persona (system prompt), the behavioral rules and the step-by-step workflows (skills).
 
-No forms. No dashboards you need to open. No financial education required.
+It started as the design of a custom-built autonomous system; today the focus is the bot. The old design is kept as an archive in the repo's `docs/` folder.
 
-**Why it works where others fail:** most financial tools are passive. They require the user to open the app precisely in the environment where money already feels emotionally heavy. AFP is built on a different premise: remove friction, reduce emotional load, and let the system act through a neutral, familiar channel.
+What the instructions encode:
 
-What makes it unique is not just the stack — it's the behavioral foundation. AFP combines **choice architecture**, **natural language interaction**, and **autonomous AI reasoning** into a system designed for people who avoid money not because they lack information, but because engaging with it hurts.
+- **Behavioral finance first** — *Nudge* (Thaler & Sunstein), *Thinking, Fast and Slow* (Kahneman) and Bernardo Fonseca Nunes. Automatic defaults, such as "caixinhas" on salary day, instead of daily discipline.
+- **Gentle by design** — no judgment, nothing unprompted, never moves money without explicit confirmation, one step at a time.
+- **Workflows** — read-only bank data through Pluggy (Open Finance), fixed vs. variable costs, credit card bill cycle, installments, salary-day caixinhas and seasonal costs.
 
-### Five integrated modules, one Signal Router
+Fun fact: the name comes from the harpy eagle, my favorite bird.
 
-A central **Signal Router (LLM)** classifies the intent of every input and routes it to the right module:
+### Lineage
 
-- **PFM** — captures, classifies, and enriches transactions from any channel. The heart of the system.
-- **Market Analysis** — provides macroeconomic context through sources like BCB, IBGE, and FEBRABAN.
-- **Investments** — tracks B3 and Tesouro Direto signals and positions.
-- **Conversational Interface** — exposes the entire system through Telegram or CLI in natural language.
-- **OPS** — integrates personal organization with Todoist and an automated Daily Planner.
+| Year | Project | What it is |
+|---|---|---|
+| 2022 | [afp-miscellaneous](https://github.com/leomachadop/afp-miscellaneous) | First sketch of the **Autonomous Financial Planner (AFP)**: an event-driven AWS architecture drawing. Archived. |
+| 2026 | [harpy-aerie](https://github.com/leomachadop/harpy-aerie) | Started as the design of a custom system; now the instruction set for the **Aerie bot**. |
 
-### Behavioral Design Foundation
-
-AFP is not a budgeting app with AI on top. It's a behavioral system built around the idea that the real gap in personal finance is often **motivation**, not information.
-
-Its conceptual base draws from:
-
-- **COM-B** — the problem is usually not capability or opportunity, but motivation.
-- **EAST / MINDSPACE** — make interaction easy, timely, emotionally safe, and low-friction.
-- **Kahneman** — avoid triggering negative System 1 reactions with stressful financial framing.
-- **Commitment devices** — rules, defaults, and conversational contracts that protect the user from emotional decision-making.
-
-This leads to one design principle: **AFP does not educate first. It acts first.**
-
-### Technical Architecture
-
-| Layer | Stack |
-|---|---|
-| **Core Runtime** | Python · MongoDB · AWS Lambda · SQS FIFO |
-| **AI Orchestration** | Signal Router (LLM) · MCP-ready multi-agent patterns · contextual enrichment |
-| **Models** | Ollama (local dev) · AWS Bedrock (production) |
-| **Interfaces** | Telegram Bot API · CLI |
-| **Integrations** | Pluggy · Todoist · email/CSV/receipt ingestion |
-| **Analytics** | Metabase |
-
-**Operating principle:** the MVP runs 100% locally — financial data never leaves the machine. Production migration should require changing only environment variables, with zero rewrite.
-
-**Built for Léo first.** One real user, ADHD, real money aversion, real Tech Lead routine. What works in practice becomes product. What doesn't, gets cut.
+**Built for me first.** What works in practice stays; what doesn't gets cut.
 
 ***
 
