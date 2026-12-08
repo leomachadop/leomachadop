@@ -34,13 +34,13 @@ Currently at Núclea, my focus is acting as a **force multiplier** across squads
 
 ***
 
-## 🦅 Harpy Aerie — a bot, not a system
+## 🦅 Harpy Aerie — a personal bot project
 
 > *"Most people don't have a financial information problem. They have an emotional aversion to money."*
 
-**[Harpy Aerie](https://github.com/leomachadop/harpy-aerie)** is my personal financial planner, and today it is a **bot**: a reusable set of instructions (in Brazilian Portuguese) that turns a general-purpose AI assistant into a planner built for people who avoid looking at their money. The repository holds the persona (system prompt), the behavioral rules and the step-by-step workflows (skills).
+**[Harpy Aerie](https://github.com/leomachadop/harpy-aerie)** is my personal financial-planner project for learning, testing and my own use. It is a **bot**: a reusable set of instructions (in Brazilian Portuguese) that turns a general-purpose AI assistant into a planner built for people who avoid looking at their money. The repository holds the persona (system prompt), the behavioral rules and the step-by-step workflows (skills).
 
-It started as the design of a custom-built autonomous system. That system is not going to exist — the focus is now the bot. The old design is kept as an archive in the repo's `docs/` folder.
+It started as the design of a custom-built autonomous system; today the focus is the bot. The old design is kept as an archive in the repo's `docs/` folder.
 
 What the instructions encode:
 
@@ -48,20 +48,14 @@ What the instructions encode:
 - **Gentle by design** — no judgment, nothing unprompted, never moves money without explicit confirmation, one step at a time.
 - **Workflows** — read-only bank data through Pluggy (Open Finance), fixed vs. variable costs, credit card bill cycle, installments, salary-day caixinhas and seasonal costs.
 
-### Why a harpy eagle?
-
-I love the harpy eagle. To me it is the most powerful and incredible eagle on the planet — and also an extremely effective and efficient animal, highly observant and lethal. *"Harpia é porque a águia mais poderosa e incrível do planeta."*
-
-That is how I want the bot to work: **observe calmly, act with precision, and be effective without asking the user for extra effort.**
-
-The harpy eagle (*Harpia harpyja*) is one of the largest and strongest eagles in the world and lives in the forests of Brazil and the Americas. *Aerie*, in English, is the nest of a bird of prey.
+Fun fact: the name comes from the harpy eagle, my favorite bird.
 
 ### Lineage
 
 | Year | Project | What it is |
 |---|---|---|
 | 2022 | [afp-miscellaneous](https://github.com/leomachadop/afp-miscellaneous) | First sketch of the **Autonomous Financial Planner (AFP)**: an event-driven AWS architecture drawing. Archived. |
-| 2026 | [harpy-aerie](https://github.com/leomachadop/harpy-aerie) | Started as the design of a system that will not be built; now the instruction set for the **Aerie bot**. |
+| 2026 | [harpy-aerie](https://github.com/leomachadop/harpy-aerie) | Started as the design of a custom system; now the instruction set for the **Aerie bot**. |
 
 **Built for me first.** What works in practice stays; what doesn't gets cut.
 
