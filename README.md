@@ -34,55 +34,29 @@ Currently at Núclea, my focus is acting as a **force multiplier** across squads
 
 ***
 
-## 🦅 Harpy Finance — Autonomous Financial Planner (AFP)
+## 🦅 Harpy Aerie — Personal Financial Planner
 
 > *"Most people don't have a financial information problem. They have an emotional aversion to money."*
 
-AFP inverts the equation: the system goes to the user — not the other way around. Transactions captured from any channel (receipt photo, Telegram message, bank CSV, purchase confirmation email) are classified, enriched with real context, and delivered back as natural language analysis.
+**[Harpy Aerie](https://github.com/leomachadop/harpy-aerie)** is my personal financial planner: a personal AI assistant, grounded in behavioral finance, built for someone who avoids looking at their money. It goes to the user instead of waiting to be opened, leans on defaults and commitment devices rather than financial education, and never moves money without explicit confirmation.
 
-No forms. No dashboards you need to open. No financial education required.
-
-**Why it works where others fail:** most financial tools are passive. They require the user to open the app precisely in the environment where money already feels emotionally heavy. AFP is built on a different premise: remove friction, reduce emotional load, and let the system act through a neutral, familiar channel.
-
-What makes it unique is not just the stack — it's the behavioral foundation. AFP combines **choice architecture**, **natural language interaction**, and **autonomous AI reasoning** into a system designed for people who avoid money not because they lack information, but because engaging with it hurts.
-
-### Five integrated modules, one Signal Router
-
-A central **Signal Router (LLM)** classifies the intent of every input and routes it to the right module:
-
-- **PFM** — captures, classifies, and enriches transactions from any channel. The heart of the system.
-- **Market Analysis** — provides macroeconomic context through sources like BCB, IBGE, and FEBRABAN.
-- **Investments** — tracks B3 and Tesouro Direto signals and positions.
-- **Conversational Interface** — exposes the entire system through Telegram or CLI in natural language.
-- **OPS** — integrates personal organization with Todoist and an automated Daily Planner.
-
-### Behavioral Design Foundation
-
-AFP is not a budgeting app with AI on top. It's a behavioral system built around the idea that the real gap in personal finance is often **motivation**, not information.
+**It does not educate first. It acts first.**
 
 Its conceptual base draws from:
 
-- **COM-B** — the problem is usually not capability or opportunity, but motivation.
-- **EAST / MINDSPACE** — make interaction easy, timely, emotionally safe, and low-friction.
+- **COM-B** — the problem is usually motivation, not capability or opportunity.
+- **EAST / MINDSPACE** — make interaction easy, timely, emotionally safe and low-friction.
 - **Kahneman** — avoid triggering negative System 1 reactions with stressful financial framing.
-- **Commitment devices** — rules, defaults, and conversational contracts that protect the user from emotional decision-making.
+- **Commitment devices** — rules, defaults and conversational contracts that protect the user from emotional decision-making.
 
-This leads to one design principle: **AFP does not educate first. It acts first.**
+### Lineage
 
-### Technical Architecture
+| Year | Project | What it is |
+|---|---|---|
+| 2022 | [afp-miscellaneous](https://github.com/leomachadop/afp-miscellaneous) | First sketch of the **Autonomous Financial Planner (AFP)**: an event-driven AWS architecture drawing. Archived. |
+| 2026 | [harpy-aerie](https://github.com/leomachadop/harpy-aerie) | The redesign under the name **Harpy Aerie**: vision, behavioral foundation and design notes. |
 
-| Layer | Stack |
-|---|---|
-| **Core Runtime** | Python · MongoDB · AWS Lambda · SQS FIFO |
-| **AI Orchestration** | Signal Router (LLM) · MCP-ready multi-agent patterns · contextual enrichment |
-| **Models** | Ollama (local dev) · AWS Bedrock (production) |
-| **Interfaces** | Telegram Bot API · CLI |
-| **Integrations** | Pluggy · Todoist · email/CSV/receipt ingestion |
-| **Analytics** | Metabase |
-
-**Operating principle:** the MVP runs 100% locally — financial data never leaves the machine. Production migration should require changing only environment variables, with zero rewrite.
-
-**Built for Léo first.** One real user, ADHD, real money aversion, real Tech Lead routine. What works in practice becomes product. What doesn't, gets cut.
+**Built for me first.** What works in practice stays; what doesn't gets cut.
 
 ***
 
